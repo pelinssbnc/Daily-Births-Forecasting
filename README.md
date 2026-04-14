@@ -1,2 +1,17 @@
-# Daily-Births-Forecasting
-Bu proje, zaman serisi - time series analiz teknikleri kullanarak günlük doğum sayılarının tahmin edilmesini amaçlamaktadır. Geçmiş veriler üzerinde yapılan analizler ve modelleme süreçleri ile geleceğe yönelik tahminler üretilmiştir.
+Daily Births Forecasting
+
+📌 Proje Hakkında
+
+Bu proje, zaman serisi (time series) analizi kullanarak günlük doğum sayılarının tahmin edilmesini amaçlamaktadır.
+
+🛠️ Teknolojiler
+
+Python, Pandas, NumPy, Matplotlib
+
+🎯 Amaç
+
+Geçmiş verilere dayanarak gelecekteki doğum sayılarını tahmin etmek.
+
+📈 Sonuç
+
+Model, veri trendlerini öğrenerek anlamlı tahminler üretmiştir.
